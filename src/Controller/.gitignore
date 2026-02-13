@@ -1,0 +1,2 @@
+# ajouter le controller ProductController.php dans le .gitignore pour éviter de le commiter
+ProductController.php

@@ -1,0 +1,25 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Nos Produits{% endblock %}
+
+{% block body %}
+<section class="hero">
+    <h1>Nos Équipements</h1>
+    <p>Découvrez notre sélection d'équipements sportifs de qualité</p>
+</section>
+
+<section class="products">
+    <div class="products-grid">
+        {% for equipment in equipments %}
+        <article class="product-card">
+            <img src="{{ equipment.img }}" alt="{{ equipment.name }}" class="product-card__img">
+            <div class="product-card__content">
+                <h3 class="product-card__title">{{ equipment.name }}</h3>
+                <p class="product-card__price">{{ equipment.price }} €</p>
+                <a href="{{ path('app_product_show', {id: equipment.id}) }}" class="btn">Voir détails</a>
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

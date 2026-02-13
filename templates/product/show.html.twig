@@ -1,0 +1,17 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ equipment.name }}{% endblock %}
+
+{% block body %}
+<section class="product-detail">
+    <div class="product-detail__container">
+        <img src="{{ equipment.img }}" alt="{{ equipment.name }}" class="product-detail__img">
+        <div class="product-detail__info">
+            <h1>{{ equipment.name }}</h1>
+            <p class="product-detail__description">{{ equipment.description }}</p>
+            <p class="product-detail__price">{{ equipment.price }} €</p>
+            <a href="{{ path('app_product') }}" class="btn">← Retour aux produits</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

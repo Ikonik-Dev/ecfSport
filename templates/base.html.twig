@@ -12,6 +12,14 @@
         {% endblock %}
     </head>
     <body>
+    <nav>
+        {# Navigation avec page d'accueil, page equipement et page contact #}
+        <ul>
+            <li><a href="{{ path('app_home') }}">Accueil</a></li>
+            <li><a href="{{ path('app_product') }}">Equipement</a></li>
+            <li><a href="{{ path('app_contact') }}">Contact</a></li>
+        </ul>
+    </nav>
         {% block body %}{% endblock %}
     </body>
 </html>
